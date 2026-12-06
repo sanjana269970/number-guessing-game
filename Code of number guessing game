@@ -1,0 +1,27 @@
+import random
+
+print("Welcome to Number Guessing Game!")
+print("I have selected a number between 1 and 100.")
+print("You have only 7 tries to guess the number!")
+print("Good luck!")
+
+number = random.randint(1, 100)
+tries = 0
+
+while tries < 7:
+    guess = int(input("Enter your guess: "))
+    tries += 1
+
+    if guess < number:
+        print("Too low! Try again.")
+
+    elif guess > number:
+        print("Too high! Try again.")
+
+    else:
+        print(f"🎉 Correct! You guessed it in {tries} attempts.")
+        break
+
+if guess != number:
+    print("😢 You didn't guess the number!")
+    print(f"The correct number was: {number}")
